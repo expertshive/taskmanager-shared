@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": "./",
+    "paths": {
+      "@task-manager/shared-types": ["../shared-types/dist"],
+      "@task-manager/shared-types/*": ["../shared-types/dist/*"]
+    }
+  },
+  "include": ["src"]
+}
